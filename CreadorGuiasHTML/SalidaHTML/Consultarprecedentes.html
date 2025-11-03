@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title> Consultar precedentes. - Manual SIAGPJ</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎯 Guía: Consultar precedentes.</h1>
+        <a class="volver" href="#" onclick="if(document.referrer){history.back();} else {window.location.href='../index.html';}">⬅ Volver</a>
+    </header>
+
+    <main>
+        <!-- Descripción de la guía -->
+        <section class="guia">
+            <h2>Descripción</h2>
+            <p>
+                Esta guía te permitirá realizar la consulta de precedentes desde el SIAGPJ. La consulta de precedentes te permite determinar en cuales otros procesos de la misma materia desde la que se realiza una consulta, participa una persona.
+            </p>
+        </section>
+
+        <!-- Pasos para crear un expediente -->
+        <section class="guia">
+            <h2>Paso a paso</h2>
+            <ol>
+                <li>Abre el menú de SIAGPJ <i class="fa fa-bars"></i> y seleccione la opción “<strong>Integraciones</strong><strong>”</strong> (ícono de integraciones), seguidamente seleccione la opción “<strong>Consultar precedentes</strong>”.</li><li>En la pantalla de consulta de precedentes podrá realizar tres tipos de búsqueda, por identificación, nombre completo o número de expediente:<ul><li>Identificación:<ul><li>Seleccione el tipo de identificación que corresponda según los datos disponibles.</li><li>Digite el número de identificación. El sistema le suministrará el formato adecuado cuando sea posible.</li><li>Presione el botón “Aplicar”.</li></ul></li><li>Nombre completo:<ul><li>Digite el nombre de la persona a buscar o parte de él.</li><li>Digite el primer apellido de la persona a buscar o parte de él.</li><li>Presione el botón “Aplicar”.</li></ul></li><li>Número de expediente:<ul><li>Digite el número de expediente en el formato convencional.</li><li>Presione el botón “Aplicar”.</li></ul></li></ul></li>
+            </ol>
+            <p style="text-align: center;"><strong>🎉 ¡Felicidades, has completado el tutorial de <strong>consultar precedentes</strong>!
+                    🎉</strong></p>
+        </section>
+
+        <!-- Demostración expandible -->
+        <section class="guia">     
+            <div id="demo-container" style="
+        border: 2px dashed #aaa; 
+        padding: 15px; 
+        text-align: center; 
+        border-radius: 10px;
+        cursor: pointer;
+        background-color: #f9f9f9;">
+				<h2>Demostración</h2>
+                <p style="color: black;">Haz clic aquí para ver la demostración de <strong>consultar precedentes</strong></p>
+                <i class="fa fa-play-circle" style="font-size: 2em; color: #0077cc;"></i>
+            </div>
+
+            <!-- Mensaje para usuarios sin JavaScript -->
+            <noscript>
+                <div style="
+            border: 2px solid #cc0000; 
+            background-color: #ffeeee; 
+            padding: 10px; 
+            border-radius: 8px; 
+            margin-top: 10px;">
+                    <strong>⚠️ JavaScript está desactivado.</strong><br>
+                    No se puede mostrar la demostración interactiva.
+                    Si deseas verla, activa JavaScript o consulta el video desde la carpeta compartida del sistema.
+                </div>
+            </noscript>
+        </section>
+
+        <!-- Script para cargar el GIF bajo demanda -->
+        <script>
+			var nombreVideo = "consultar_precedentes.mp4";
+			if(!nombreVideo)
+			{
+			document.getElementById('demo-container').style.display = 'none';
+			} else 
+			{			
+				document.getElementById('demo-container').addEventListener('click', function () {
+					this.innerHTML = `
+						<video controls style="width:100%; max-width:600px; border-radius:10px;">
+						<source src="../videos/consultar_precedentes.mp4" type="video/mp4">
+						Tu navegador no soporta el formato de video.
+						</video>
+						`;
+					this.style.border = 'none';
+					this.style.cursor = 'default';
+					this.style.backgroundColor = 'transparent';
+				});
+			}
+        </script>
+
+        <!-- Consejos adicionales -->
+        <section class="tips"><h2>Consejos</h2><ul><li>La consulta de precedentes únicamente muestra procesos de la misma materia desde la cual se realiza la consulta.</li><li>Aportar el nombre y los dos apellidos de forma completa en la consulta por nombre y apellidos permitirá que el sistema responda de forma más rápida y muestre resultados más relevantes.</li></ul></section>
+
+        <!-- Glosario -->
+        <section class="guia"><h2>Glosario</h2><p><strong>Tipo de identificación</strong>: Se refiere el tipo de documento de identidad que porta una persona para ser identificado de forma inequívoca.</p></section>
+    </main>
+
+    <footer>
+        © 2025 SIAGPJ — Guía de Usuario
+    </footer>
+
+</body>
+
+</html>
